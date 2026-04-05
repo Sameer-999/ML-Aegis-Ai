@@ -1,0 +1,5 @@
+{
+  "name": "Aegis AI Trading Agent",
+  "description": "An AI-powered trading agent with reinforcement learning capabilities, MT5 connectivity, and real-time performance monitoring.",
+  "requestFramePermissions": []
+}
